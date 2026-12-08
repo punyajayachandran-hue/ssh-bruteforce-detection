@@ -1,0 +1,45 @@
+Dec 08 01:42:02 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 08 01:42:02 kali sshd[10370]: Server listening on 0.0.0.0 port 22.
+Dec 08 01:42:02 kali sshd[10370]: Server listening on :: port 22.
+Dec 08 01:42:02 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 08 01:59:53 kali sshd-session[19695]: WARNING: connection from 127.0.0.1 port 34110 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+Dec 08 01:59:53 kali sshd-session[19695]: Received disconnect from 127.0.0.1 port 34110:11: Bye Bye [preauth]
+Dec 08 01:59:53 kali sshd-session[19695]: Disconnected from authenticating user testuser 127.0.0.1 port 34110 [preauth]
+Dec 08 01:59:53 kali sshd-session[19709]: WARNING: connection from 127.0.0.1 port 34148 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+Dec 08 01:59:53 kali sshd-session[19707]: WARNING: connection from 127.0.0.1 port 34126 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+Dec 08 01:59:53 kali sshd-session[19715]: WARNING: connection from 127.0.0.1 port 34170 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+Dec 08 01:59:53 kali sshd-session[19708]: WARNING: connection from 127.0.0.1 port 34142 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+Dec 08 01:59:53 kali sshd-session[19713]: WARNING: connection from 127.0.0.1 port 34162 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+Dec 08 01:59:54 kali unix_chkpwd[19720]: password check failed for user (testuser)
+Dec 08 01:59:54 kali sshd-session[19707]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+Dec 08 01:59:54 kali sshd-session[19707]: pam_winbind(sshd:auth): getting password (0x00000388)
+Dec 08 01:59:54 kali sshd-session[19707]: pam_winbind(sshd:auth): pam_get_item returned a password
+Dec 08 01:59:54 kali sshd-session[19707]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Dec 08 01:59:54 kali sshd-session[19707]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'testuser')
+Dec 08 01:59:54 kali sshd-session[19709]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+Dec 08 01:59:54 kali sshd-session[19709]: pam_winbind(sshd:auth): getting password (0x00000388)
+Dec 08 01:59:54 kali sshd-session[19709]: pam_winbind(sshd:auth): pam_get_item returned a password
+Dec 08 01:59:54 kali sshd-session[19709]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Dec 08 01:59:54 kali sshd-session[19709]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'testuser')
+Dec 08 01:59:54 kali unix_chkpwd[19724]: password check failed for user (testuser)
+Dec 08 01:59:54 kali sshd-session[19715]: Accepted password for testuser from 127.0.0.1 port 34170 ssh2
+Dec 08 01:59:54 kali sshd-session[19708]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+Dec 08 01:59:54 kali sshd-session[19708]: pam_winbind(sshd:auth): getting password (0x00000388)
+Dec 08 01:59:54 kali sshd-session[19708]: pam_winbind(sshd:auth): pam_get_item returned a password
+Dec 08 01:59:54 kali sshd-session[19708]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Dec 08 01:59:54 kali sshd-session[19708]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'testuser')
+Dec 08 01:59:54 kali sshd-session[19713]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+Dec 08 01:59:54 kali sshd-session[19713]: pam_winbind(sshd:auth): getting password (0x00000388)
+Dec 08 01:59:54 kali sshd-session[19713]: pam_winbind(sshd:auth): pam_get_item returned a password
+Dec 08 01:59:54 kali sshd-session[19713]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Dec 08 01:59:54 kali sshd-session[19713]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'testuser')
+Dec 08 01:59:54 kali sshd-session[19715]: pam_unix(sshd:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+Dec 08 01:59:55 kali sshd-session[19707]: Failed password for testuser from 127.0.0.1 port 34126 ssh2
+Dec 08 01:59:55 kali sshd-session[19707]: Connection closed by authenticating user testuser 127.0.0.1 port 34126 [preauth]
+Dec 08 01:59:55 kali sshd-session[19709]: Failed password for testuser from 127.0.0.1 port 34148 ssh2
+Dec 08 01:59:55 kali sshd-session[19708]: Failed password for testuser from 127.0.0.1 port 34142 ssh2
+Dec 08 01:59:56 kali sshd-session[19708]: Connection closed by authenticating user testuser 127.0.0.1 port 34142 [preauth]
+Dec 08 01:59:56 kali sshd-session[19713]: Failed password for testuser from 127.0.0.1 port 34162 ssh2
+Dec 08 01:59:57 kali sshd-session[19709]: Connection closed by authenticating user testuser 127.0.0.1 port 34148 [preauth]
+Dec 08 01:59:57 kali sshd-session[19713]: Connection closed by authenticating user testuser 127.0.0.1 port 34162 [preauth]
+Dec 08 01:59:57 kali sshd[10370]: srclimit_penalise: 127.0.0.1/32: activating ipv4 penalty of 18.029 seconds for penalty: failed authentication
